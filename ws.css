@@ -1,0 +1,185 @@
+*{
+    margin: 0px;
+    padding: 0px;
+   
+}
+.btn1{
+    background-color: red;
+    color: white;
+    border-radius: 25px;
+    padding: 10px;
+    border: none;
+    font-size: 15px;
+}
+
+.head{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    gap: 25px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    height: 60px;
+    z-index: 1;
+   
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly ;
+    gap: 25px;
+    align-items: center;
+    font-size: 20px;
+}
+.main{
+    font-family: cursive;
+    font-size: 20px;
+    background-color: ghostwhite;
+    width: 100%;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.btn3 {
+    padding: 10px;
+    border: none;
+    font-size: 20px;
+    background-color: ghostwhite;  
+}
+.btn1:hover{
+    background-color: aqua;
+    transform:scale(1) ;
+    transition:  all 1s;
+}
+.left{
+    width: 550px;
+   
+}
+.image{
+    transform: translateX(0px);
+    animation: float 2s ease-out infinite;
+}
+@keyframes float {
+    0%{
+        transform: translateY(0px);  
+    }
+    50%{
+        transform: translateY(-40px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+.aus{
+display: flex;
+justify-content: center;
+font-size: 20px;
+margin-top: 10px;
+}
+.span span{
+    color: red;
+    
+}
+.span {
+    text-align: center;
+     font-size: 35px;
+     font-family: cursive;
+}
+.img2{
+    width: 700px;
+    height: 500px;
+    margin-left: 50px;
+}
+.imgtxt{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    
+}
+.txt2{
+    font-size: 20px;
+    font-family: cursive;
+    margin-right: 100px;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+.img3{
+    height: 440px;
+    width: 600px;
+    margin-top: 10px;
+}
+.table{
+    text-align: center;
+    margin-top: 10px;
+}
+.contact{
+    text-align: center;
+    color: red;
+    margin-top: 10px;
+     
+}
+.tablecontact{
+    border: 5px solid black;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.onetofour{
+    background-color: beige;
+    width: 100%;
+    height: 300px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.one{
+    height: 250px;
+    width: 300px;
+    background-color: red;
+    color: white;
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+    font-size: large;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+   
+}
+.two{
+    height: 250px;
+    width: 300px;
+    background-color: white;
+     border: 2px solid black;
+     color: black;
+     padding: 20px;
+     text-align: center;
+     
+    
+}
+.three{
+    height: 250px;
+    width: 300px;
+    background-color: white;
+     border: 2px solid black;
+    
+}
+.four{
+    height: 250px;
+    width: 300px;
+    background-color: white; 
+     border: 2px solid black; 
+}
+.learnmore{
+   padding: 10px;
+    border: none;
+    font-size: 20px;
+    background-color: brown;   
+    border-radius: 25px;
+    margin-top: 10px;
+}
+.h2{
+    margin-top: 100px;
+}
+   
