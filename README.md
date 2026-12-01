@@ -1,58 +1,36 @@
-# Yippee-Webpage
+# Yippee Webpage
 
-A simple static restaurant-style webpage inspired by the Yummy Bootstrap template, customized for **Sunfeast Yippee**. The project uses HTML and CSS to display a hero section, about section, booking details, and informational cards.
+A simple static restaurant-style webpage inspired by the Yummy Bootstrap template and customized around Sunfeast Yippee. It is a first-webpage project built with HTML and CSS.
 
 ## Features
 
-- Sticky header and navigation menu
+- Sticky header with navigation links
 - Hero section with a promotional heading and image
-- Floating food image animation
+- Animated floating hero image
 - About section with project and product details
-- Table booking information
-- Responsive layout using CSS Flexbox
-- Informational cards for highlights
+- Booking call-to-action and informational cards
 
-## Technologies Used
+> **Note:** This is a front-end demonstration. The navigation links and booking buttons are visual examples and are not connected to a booking service or backend.
+
+## Technologies
 
 - HTML5
-- CSS3
+- CSS3 (including Flexbox and keyframe animation)
 - External images hosted by BootstrapMade
 
-## Project Structure
+## Run locally
 
-```text
-Yippee-Webpage/
-├── README.md
-├── ws.html
-└── ws.css
-```
-
-## Getting Started
-
-### Prerequisites
-
-No dependencies or build tools are required. A modern web browser is sufficient.
-
-### Run Locally
-
-1. Clone the repository:
+No dependencies or build tools are required. Clone the repository and open `ws.html` in a modern web browser, or use the Live Server extension in Visual Studio Code.
 
 ```bash
 git clone https://github.com/Nikhilraj047/Yippee-Webpage.git
-```
-
-2. Open the project folder:
-
-```bash
 cd Yippee-Webpage
 ```
 
-3. Open `ws.html` directly in a browser, or use the Live Server extension in Visual Studio Code.
+## Project files
 
-## Files
-
-- `ws.html` — contains the webpage structure and content.
-- `ws.css` — contains the layout, typography, colors, and animations.
+- `ws.html` — webpage structure and content.
+- `ws.css` — layout, colors, typography, and animation styles.
 - `README.md` — project documentation.
 
 ## Author
